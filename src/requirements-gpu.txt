@@ -1,0 +1,5 @@
+# Separate CPython 3.11.15 environment. See the CUDA 12.4 index in README.
+numpy==1.23.5
+pandas==1.5.3
+requests==2.34.2
+torch==2.5.1+cu124

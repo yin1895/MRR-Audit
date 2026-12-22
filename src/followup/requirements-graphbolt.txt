@@ -1,0 +1,18 @@
+# CPython 3.12.13, torch 2.4.0+cpu. Install DGL separately as in README.
+numpy==1.26.4
+scipy==1.15.3
+requests==2.34.2
+pandas==2.2.3
+Jinja2==3.1.6
+sympy==1.13.3
+filelock==4.0.8
+networkx==3.7
+fsspec==2026.9.0
+torch-geometric==2.6.1
+packaging==26.3
+typing_extensions==4.16.0
+lightning-utilities==0.15.3
+pydantic==2.13.5
+PyYAML==6.0.3
+psutil==7.2.2
+tqdm==4.70.1
